@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/43933778/how-to-get-inner-text-of-an-element-in-selenium
